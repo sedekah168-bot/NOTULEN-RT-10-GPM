@@ -85,7 +85,7 @@ const API_URL = 'TEMPEL_URL_WEB_APP_GAS_ANDA/exec';
 // Penghubung GitHub Pages ke GAS tanpa google.script.run dan tanpa CORS fetch.
 const api = req => new Promise((resolve, reject) => {
   if (!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(API_URL)) {
-    reject(new Error('Isi API_URL dengan URL Web App GAS yang benar dan berakhiran /exec.'));
+    reject(new Error('https://script.google.com/macros/s/AKfycbxva-ZnRiz6EnmAiz6Oq0GFgGSbbH7IguUzFLI6Qfxfvs4-hBCGOKxyUY4qlCkBSOkd/exec'));
     return;
   }
   const requestId = 'gpm_' + Date.now() + '_' + Math.random().toString(36).slice(2);
